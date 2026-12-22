@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.squadbear/hr",
+  "title": "SquadBear",
+  "description": "HR your assistant can operate: leave, time, attendance and team health, with your own permissions.",
+  "version": "1.0.0",
+  "websiteUrl": "https://squadbear.com/mcp/",
+  "repository": {
+    "url": "https://github.com/squadbear/mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://app.squadbear.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.squadbear.com/mcp"
+    }
+  ]
+}
